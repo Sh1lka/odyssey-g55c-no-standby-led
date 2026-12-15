@@ -37,8 +37,8 @@ Check your current firmware before doing anything:
 ## Download & Installation
 
 ### 1. Get the patched firmware
-- **Option A (Pre-built):** Download `M-C5500GGZA-1008.4[C0F1].img` from **[Releases](https://github.com/Sh1lka/odyssey-g55c-no-standby-led/releases/latest)**.
-  - Size: `3,449,760` bytes
+- **Option A (Pre-built):** Download `M-C5500GGZA-1008.4.zip` from **[Releases](https://github.com/Sh1lka/odyssey-g55c-no-standby-led/releases/latest)** and extract `M-C5500GGZA-1008.4[C0F1].img` (it is zipped so GitHub does not strip the `[` `]` brackets required by the monitor's updater).
+  - Extracted file: `M-C5500GGZA-1008.4[C0F1].img` (`3,449,760` bytes)
   - `sum16`: `0xC0F1`
   - SHA-256: `489285a107545e3d7d80dfb7f3505cbb38c7f2ce7f17598aecaab9eab9a7df07`
 - **Option B (Build it yourself from Samsung's official image):**
@@ -105,7 +105,7 @@ Base image: official `M-C5500GGZA-1008.3[C145].img` (Novatek NT68500 dual-core: 
 ⚠️ **ТОЛЬКО для мониторов с прошивкой ветки `M-C5500GGZA-*`** (`Меню → Поддержка → Информация → Версия ПО`). Не прошивайте на другие модели с другим префиксом прошивки!
 
 ### Установка
-1. Скачайте готовый файл `M-C5500GGZA-1008.4[C0F1].img` из раздела **[Releases](https://github.com/Sh1lka/odyssey-g55c-no-standby-led/releases/latest)** (или соберите сами из официальной `1008.3` с помощью `BuildNoStandbyLed.cs`).
+1. Скачайте архив `M-C5500GGZA-1008.4.zip` из раздела **[Releases](https://github.com/Sh1lka/odyssey-g55c-no-standby-led/releases/latest)** и распакуйте файл `M-C5500GGZA-1008.4[C0F1].img` (либо соберите сами из официальной `1008.3` с помощью `BuildNoStandbyLed.cs`).
 2. **Подготовьте флешку строго в `MBR + FAT32`** (оптимально — один основной активный раздел на 2 ГБ, флешка USB 2.0). Если монитор пишет *«Обновление не найдено»*, почти всегда причина в таблице разделов GPT или exFAT/NTFS — переразметьте флешку через **Rufus** (`Незагрузочный образ` + `MBR` + `FAT32`) или скрипт `PrepareUsb.ps1`.
 3. Скопируйте `M-C5500GGZA-1008.4[C0F1].img` строго в **корень флешки** (не переименовывая).
 4. Вставьте флешку в порт **USB `SERVICE`** на мониторе, подождите 5–10 секунд и запустите **`Меню → Поддержка → Обновление ПО`**.
